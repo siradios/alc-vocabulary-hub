@@ -1,0 +1,2114 @@
+{
+  "project": "ALC Vocabulary Hub",
+  "schema_version": "1.0",
+  "source": {
+    "filename": "ALCPT words.pdf",
+    "pages": 35,
+    "policy": "Preserve source wording and provenance. Do not silently correct uncertain definitions."
+  },
+  "categories": [
+    {
+      "id": "CORE",
+      "name": "Core Vocabulary",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "LISTEN",
+      "name": "Listening Vocabulary",
+      "source_pages": [
+        2,
+        4
+      ],
+      "subcategories": [
+        "Listening words",
+        "Action verbs",
+        "Listening phrases"
+      ]
+    },
+    {
+      "id": "PHRASAL",
+      "name": "Phrasal Verbs",
+      "source_pages": [
+        4,
+        25
+      ]
+    },
+    {
+      "id": "ADDITIONAL",
+      "name": "Additional Vocabulary",
+      "source_pages": [
+        26,
+        29
+      ]
+    },
+    {
+      "id": "SYN",
+      "name": "Synonyms",
+      "source_pages": [
+        30,
+        35
+      ]
+    }
+  ],
+  "entry_schema": {
+    "id": "stable unique identifier",
+    "headword": "string",
+    "part_of_speech": "string or null",
+    "category_ids": [
+      "category ID"
+    ],
+    "subcategories": [
+      "optional subgroup"
+    ],
+    "senses": [
+      {
+        "sense_id": "stable identifier",
+        "source_definition": "verbatim source wording",
+        "verified_definition": "optional reviewed definition",
+        "source_example": "verbatim source example or null",
+        "review_status": "unreviewed | verified | flagged"
+      }
+    ],
+    "synonyms": [
+      "string"
+    ],
+    "source_pages": [
+      1
+    ],
+    "source_notes": "string or null",
+    "duplicate_of": "entry ID or null"
+  },
+  "quiz_policy": {
+    "source_grounded": true,
+    "exclude_flagged_entries_by_default": true,
+    "allow_multiple_senses": true,
+    "question_types": [
+      "multiple_choice",
+      "gap_fill",
+      "matching",
+      "true_false",
+      "synonym_selection",
+      "contextual_question"
+    ]
+  },
+  "entries": [
+    {
+      "id": "ALC-0001",
+      "headword": "abundant",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0001-S1",
+          "source_definition": "Present in large quantities; plentiful.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0002",
+      "headword": "accelerate",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0002-S1",
+          "source_definition": "To increase speed or make something happen faster.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0003",
+      "headword": "adjacent",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0003-S1",
+          "source_definition": "Next to or close to something; near.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0004",
+      "headword": "apparatus",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0004-S1",
+          "source_definition": "Equipment or tools used for a specific purpose.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0005",
+      "headword": "assess",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0005-S1",
+          "source_definition": "To evaluate or estimate the nature, value, or quality of something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0006",
+      "headword": "comprehend",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0006-S1",
+          "source_definition": "To understand something fully.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0007",
+      "headword": "deficient",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0007-S1",
+          "source_definition": "Lacking in some quality or amount; insufficient.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0008",
+      "headword": "deliberate",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0008-S1",
+          "source_definition": "Done intentionally; purposeful.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0009",
+      "headword": "derive",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0009-S1",
+          "source_definition": "To obtain something from a specified source.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0010",
+      "headword": "diverse",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0010-S1",
+          "source_definition": "Showing a variety of different elements; varied.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0011",
+      "headword": "elevate",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0011-S1",
+          "source_definition": "To raise or lift something to a higher position.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0012",
+      "headword": "enhance",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0012-S1",
+          "source_definition": "To improve the quality, value, or extent of something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0013",
+      "headword": "evaluate",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0013-S1",
+          "source_definition": "To judge or determine the significance, value, or quality of something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0014",
+      "headword": "extract",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0014-S1",
+          "source_definition": "To remove or take out, often by effort or force.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0015",
+      "headword": "fluctuate",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0015-S1",
+          "source_definition": "To rise and fall irregularly; to vary.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0016",
+      "headword": "generate",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0016-S1",
+          "source_definition": "To produce or create something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0017",
+      "headword": "hesitate",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0017-S1",
+          "source_definition": "To pause before saying or doing something, often due to uncertainty.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0018",
+      "headword": "identify",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0018-S1",
+          "source_definition": "To recognize or establish what something is.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0019",
+      "headword": "indicate",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0019-S1",
+          "source_definition": "To point out or show something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0020",
+      "headword": "integrate",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0020-S1",
+          "source_definition": "To combine parts to make a whole.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0021",
+      "headword": "interpret",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0021-S1",
+          "source_definition": "To explain the meaning of something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0022",
+      "headword": "maintain",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0022-S1",
+          "source_definition": "To keep something in good condition; to continue.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0023",
+      "headword": "modify",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0023-S1",
+          "source_definition": "To make changes to something, usually to improve it.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0024",
+      "headword": "notify",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE",
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0024-S1",
+          "source_definition": "To inform someone about something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        },
+        {
+          "sense_id": "ALC-0024-S2",
+          "source_definition": "To inform someone officially about something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1,
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0025",
+      "headword": "observe",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0025-S1",
+          "source_definition": "To watch or notice something carefully.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0026",
+      "headword": "omit",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0026-S1",
+          "source_definition": "To leave out or exclude something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0027",
+      "headword": "precise",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0027-S1",
+          "source_definition": "Exact or accurate in detail.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0028",
+      "headword": "prohibit",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0028-S1",
+          "source_definition": "To formally forbid something by law or rule.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0029",
+      "headword": "reinforce",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0029-S1",
+          "source_definition": "To strengthen or support something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0030",
+      "headword": "sufficient",
+      "part_of_speech": null,
+      "category_ids": [
+        "CORE"
+      ],
+      "subcategories": [],
+      "senses": [
+        {
+          "sense_id": "ALC-0030-S1",
+          "source_definition": "Enough for a particular purpose.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        1
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0031",
+      "headword": "aircraft",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0031-S1",
+          "source_definition": "A vehicle designed for air travel, such as an airplane or helicopter.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0032",
+      "headword": "altitude",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0032-S1",
+          "source_definition": "The height of an object above sea level or ground level.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0033",
+      "headword": "approach",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0033-S1",
+          "source_definition": "To come near or closer to something or someone.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0034",
+      "headword": "assembly",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0034-S1",
+          "source_definition": "A group of people gathered together for a specific purpose.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0035",
+      "headword": "atmosphere",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0035-S1",
+          "source_definition": "The mood or feeling in a particular place; also refers to the layer of gases around Earth.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0036",
+      "headword": "briefing",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0036-S1",
+          "source_definition": "A short meeting or set of instructions about a specific task or operation.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0037",
+      "headword": "cargo",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0037-S1",
+          "source_definition": "Goods or items transported by a vehicle, ship, or plane.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0038",
+      "headword": "compartment",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0038-S1",
+          "source_definition": "A separate section within a larger space, such as on a plane or train.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0039",
+      "headword": "destination",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0039-S1",
+          "source_definition": "The place where someone or something is going.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0040",
+      "headword": "equipment",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0040-S1",
+          "source_definition": "Tools or devices used for a particular purpose.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0041",
+      "headword": "familiarize",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0041-S1",
+          "source_definition": "To learn or get to know something well.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0042",
+      "headword": "fuel",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0042-S1",
+          "source_definition": "A substance used to produce energy, such as gasoline or diesel.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0043",
+      "headword": "instructions",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0043-S1",
+          "source_definition": "Detailed information on how to do or operate something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0044",
+      "headword": "maintenance",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0044-S1",
+          "source_definition": "The act of keeping something in good working condition.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0045",
+      "headword": "obstacle",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0045-S1",
+          "source_definition": "Something that blocks or hinders progress.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0046",
+      "headword": "operation",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0046-S1",
+          "source_definition": "A planned activity, especially one involving multiple steps or procedures.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0047",
+      "headword": "passenger",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0047-S1",
+          "source_definition": "A person traveling in a vehicle but not driving or operating it.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0048",
+      "headword": "procedure",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0048-S1",
+          "source_definition": "A specific way of doing something, often following rules or guidelines.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0049",
+      "headword": "schedule",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0049-S1",
+          "source_definition": "A plan for carrying out activities or tasks at specific times.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0050",
+      "headword": "signal",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0050-S1",
+          "source_definition": "A gesture, action, or sound used to communicate.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0051",
+      "headword": "turbulence",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0051-S1",
+          "source_definition": "Irregular or violent movement of air, often experienced during a flight.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0052",
+      "headword": "visibility",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0052-S1",
+          "source_definition": "The ability to see clearly, especially in weather conditions.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0053",
+      "headword": "warning",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0053-S1",
+          "source_definition": "A statement or indication of possible danger or a problem.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0054",
+      "headword": "weather conditions",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening words"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0054-S1",
+          "source_definition": "The state of the atmosphere, including temperature, wind, and precipitation.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        2
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0055",
+      "headword": "adjust",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0055-S1",
+          "source_definition": "To change or modify something to make it better.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0056",
+      "headword": "advise",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0056-S1",
+          "source_definition": "To offer suggestions or recommendations.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0057",
+      "headword": "announce",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0057-S1",
+          "source_definition": "To make a public or formal statement.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0058",
+      "headword": "assist",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0058-S1",
+          "source_definition": "To help someone or provide support.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0059",
+      "headword": "check",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0059-S1",
+          "source_definition": "To examine or verify something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0060",
+      "headword": "climb",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0060-S1",
+          "source_definition": "To move upwards, often referring to altitude in aviation.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0061",
+      "headword": "confirm",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0061-S1",
+          "source_definition": "To ensure that something is correct or true.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0062",
+      "headword": "delay",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0062-S1",
+          "source_definition": "To make something happen later than planned.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0063",
+      "headword": "descend",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0063-S1",
+          "source_definition": "To move downward, especially in altitude.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0064",
+      "headword": "inspect",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0064-S1",
+          "source_definition": "To look at something carefully to ensure it is in good condition.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0065",
+      "headword": "land",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0065-S1",
+          "source_definition": "To bring an aircraft down to the ground.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0066",
+      "headword": "lift",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0066-S1",
+          "source_definition": "To raise something to a higher position.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0067",
+      "headword": "listen",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0067-S1",
+          "source_definition": "To pay attention to sound or spoken words.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0068",
+      "headword": "proceed",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0068-S1",
+          "source_definition": "To continue or move forward.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0069",
+      "headword": "report",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Action verbs"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0069-S1",
+          "source_definition": "To give information about something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0070",
+      "headword": "attention, please",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening phrases"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0070-S1",
+          "source_definition": "Used to alert listeners to an important announcement.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0071",
+      "headword": "stand by",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening phrases"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0071-S1",
+          "source_definition": "A request to wait or be ready for further instructions.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0072",
+      "headword": "be advised",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening phrases"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0072-S1",
+          "source_definition": "A formal way to inform or warn about something.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0073",
+      "headword": "on schedule",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening phrases"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0073-S1",
+          "source_definition": "Happening at the planned or expected time.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0074",
+      "headword": "out of service",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening phrases"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0074-S1",
+          "source_definition": "Not functioning or not available for use.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0075",
+      "headword": "ready for takeoff",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening phrases"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0075-S1",
+          "source_definition": "Preparing to begin a flight.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0076",
+      "headword": "report to",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening phrases"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0076-S1",
+          "source_definition": "Go to a specific place or person for further instructions.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0077",
+      "headword": "under control",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening phrases"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0077-S1",
+          "source_definition": "A situation that is being managed successfully.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0078",
+      "headword": "well done",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening phrases"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0078-S1",
+          "source_definition": "A compliment or acknowledgment of success.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "ALC-0079",
+      "headword": "you are cleared to…",
+      "part_of_speech": null,
+      "category_ids": [
+        "LISTEN"
+      ],
+      "subcategories": [
+        "Listening phrases"
+      ],
+      "senses": [
+        {
+          "sense_id": "ALC-0079-S1",
+          "source_definition": "Official permission to proceed with an action, often heard in aviation contexts.",
+          "verified_definition": null,
+          "source_example": null,
+          "review_status": "unreviewed"
+        }
+      ],
+      "synonyms": [],
+      "source_pages": [
+        3
+      ],
+      "source_notes": null,
+      "duplicate_of": null
+    }
+  ],
+  "import_status": {
+    "completed_sections": [
+      "Core Vocabulary (pp. 1–2)",
+      "Listening words (pp. 2–3)",
+      "Action verbs (p. 3)",
+      "Listening phrases (pp. 3–4)"
+    ],
+    "imported_unique_headwords": 79,
+    "status": "Initial source transcription complete for these sections; review and remaining sections pending."
+  }
+}
